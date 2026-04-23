@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.SmartCart" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorBackground">@color/smartcart_surface</item>
+        <item name="android:statusBarColor">@color/smartcart_surface</item>
+        <item name="android:navigationBarColor">@color/smartcart_surface</item>
+    </style>
+</resources>

@@ -1,0 +1,46 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Android/Gradle module build outputs
+**/build/
+**/out/
+
+# IDE/project metadata
+.idea/
+.vscode/
+*.ipr
+*.iws
+
+# Kotlin/Java caches
+*.class
+.kotlin/
+
+# Signing and local secrets
+*.jks
+*.keystore
+keystore.properties
+*.pem
+*.key
+*.p12
+*.env
+
+# Android Studio generated files
+/.navigation/
+/.cxx/
+
+# OS junk
+Thumbs.db
+Desktop.ini
