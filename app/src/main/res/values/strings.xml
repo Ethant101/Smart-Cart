@@ -26,6 +26,9 @@
     <string name="resume">Resume</string>
     <string name="pause">Pause</string>
     <string name="stop">Stop</string>
+    <string name="end_run">End run</string>
+    <string name="end_run_confirm_title">End this run?</string>
+    <string name="end_run_confirm_message">This will stop the timer and open your summary.</string>
     <string name="trip_summary">Trip summary</string>
     <string name="trip_complete">Trip complete!</string>
     <string name="grade_trophy">Grade %1$s</string>
@@ -63,6 +66,9 @@
     <string name="best_run_ipm">Best run</string>
     <string name="recent_runs">Recent runs</string>
     <string name="run_card_line">%1$d items - Grade %2$s - %3$.1f ipm</string>
+    <string name="run_card_items_count">%1$d items</string>
+    <string name="run_card_grade">Grade %1$s</string>
+    <string name="run_card_ipm">%1$.1f ipm</string>
     <string name="overall_efficiency_rating">Overall efficiency rating</string>
     <string name="total_time_spent_shopping">Total time spent shopping</string>
 </resources>
